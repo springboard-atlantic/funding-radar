@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-21T19:49:50+00:00",
+  "generated": "2026-12-28T20:45:38+00:00",
   "baseline": "2026-10-26",
-  "item_count": 352
+  "item_count": 343
  },
  "sources": [
   {
@@ -13,7 +13,7 @@
    "ok": true,
    "count": 19,
    "error": null,
-   "seconds": 1.0
+   "seconds": 2.9
   },
   {
    "id": "acoa-aif",
@@ -23,7 +23,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 2.1
+   "seconds": 2.7
   },
   {
    "id": "cfi",
@@ -33,7 +33,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "ocean-supercluster",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "seconds": 2.8
+   "seconds": 1.3
   },
   {
    "id": "cancer-society",
@@ -53,7 +53,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "id": "cssp",
@@ -63,7 +63,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 1.1
+   "seconds": 1.3
   },
   {
    "id": "cihr",
@@ -73,7 +73,7 @@
    "ok": true,
    "count": 26,
    "error": null,
-   "seconds": 1.7
+   "seconds": 0.4
   },
   {
    "id": "cihr-launched",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 12,
    "error": null,
-   "seconds": 3.1
+   "seconds": 7.9
   },
   {
    "id": "cihr-upcoming",
@@ -93,7 +93,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "seconds": 4.6
+   "seconds": 1.6
   },
   {
    "id": "cipo-financing",
@@ -103,7 +103,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "id": "cipo-ktep",
@@ -113,7 +113,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "id": "cican",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 22.3
+   "seconds": 0.4
   },
   {
    "id": "dnd-nserc-trainee",
@@ -133,7 +133,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 4.6
+   "seconds": 2.6
   },
   {
    "id": "drdc-partnerships",
@@ -143,7 +143,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 3.5
+   "seconds": 5.1
   },
   {
    "id": "genome-canada",
@@ -153,7 +153,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 0.8
+   "seconds": 1.5
   },
   {
    "id": "global-clusters",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "id": "gc-news",
@@ -173,7 +173,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   {
    "id": "ideas",
@@ -183,7 +183,7 @@
    "ok": true,
    "count": 6,
    "error": null,
-   "seconds": 25.5
+   "seconds": 2.3
   },
   {
    "id": "tcs-ipp",
@@ -193,7 +193,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 4.1
+   "seconds": 4.2
   },
   {
    "id": "innovation-pei",
@@ -203,17 +203,17 @@
    "ok": true,
    "count": 27,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.7
   },
   {
    "id": "isc",
    "name": "Innovative Solutions Canada",
    "url": "https://ised-isde.canada.ca/site/innovative-solutions-canada/en",
    "region": "National",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "seconds": 0.2
+   "ok": false,
+   "count": 0,
+   "error": "no items found – page layout may have changed",
+   "seconds": 0.5
   },
   {
    "id": "invest-ns",
@@ -221,9 +221,9 @@
    "url": "https://investnovascotia.ca/incentives-programs-services",
    "region": "Nova Scotia",
    "ok": true,
-   "count": 27,
+   "count": 18,
    "error": null,
-   "seconds": 33.4
+   "seconds": 25.6
   },
   {
    "id": "ised-ip",
@@ -233,7 +233,7 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "id": "mun-rfd",
@@ -241,9 +241,9 @@
    "url": "https://research-tools.mun.ca/funding/opportunities/",
    "region": "Atlantic",
    "ok": true,
-   "count": 128,
+   "count": 129,
    "error": null,
-   "seconds": 167.9
+   "seconds": 77.7
   },
   {
    "id": "mitacs",
@@ -253,7 +253,7 @@
    "ok": true,
    "count": 15,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "ms-canada",
@@ -263,7 +263,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "seconds": 0.2
+   "seconds": 1.3
   },
   {
    "id": "dnd-ip",
@@ -273,7 +273,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 1.1
+   "seconds": 2.1
   },
   {
    "id": "nbif",
@@ -293,7 +293,7 @@
    "ok": true,
    "count": 7,
    "error": null,
-   "seconds": 1.6
+   "seconds": 7.0
   },
   {
    "id": "nl-jgrd",
@@ -303,7 +303,7 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "seconds": 1.3
+   "seconds": 24.6
   },
   {
    "id": "ngen",
@@ -333,7 +333,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403",
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "id": "nrc-irap",
@@ -343,7 +343,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "irap-youth",
@@ -353,7 +353,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "nrc-ip-licensing",
@@ -363,7 +363,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "nserc",
@@ -373,7 +373,7 @@
    "ok": true,
    "count": 24,
    "error": null,
-   "seconds": 5.5
+   "seconds": 4.9
   },
   {
    "id": "research-nb",
@@ -383,7 +383,7 @@
    "ok": false,
    "count": 7,
    "error": "connection refused by site (possible bot protection) – showing the program list kept in sources.yaml",
-   "seconds": 18.4
+   "seconds": 19.0
   },
   {
    "id": "research-ns",
@@ -393,7 +393,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "seconds": 1.2
+   "seconds": 0.8
   },
   {
    "id": "springboard-ip",
@@ -403,7 +403,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 7.1
+   "seconds": 4.7
   },
   {
    "id": "sshrc",
@@ -413,7 +413,7 @@
    "ok": true,
    "count": 34,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "id": "swpp",
@@ -423,15 +423,119 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "seconds": 2.3
+   "seconds": 3.0
   }
  ],
  "items": [
   {
+   "id": "5c958627571f6cd6",
+   "title": "Mourou-Strickland Programme",
+   "url": "https://research-tools.mun.ca/funding/opportunities/mourou-strickland-programme/",
+   "description": "The Mourou-Strickland Mobility Programme is an initiative of the French Embassy in Canada. Its aim is at encouraging research collaboration between France and Canada and foster increased knowledge of specific research and innovation ecosystems in both countries.",
+   "funder": "French Embassy in Ottawa",
+   "via": "Memorial University",
+   "source_id": "mun-rfd",
+   "source_name": "Memorial University – Research Funding Database",
+   "region": "Atlantic",
+   "kind": "Call",
+   "categories": [
+    "Research",
+    "Industry partnership"
+   ],
+   "audience": [],
+   "deadline": "2027-02-05",
+   "status": "open",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "3e0878fccfe36b18",
+   "title": "Education and Simulation in Anesthesia Section Research Grant",
+   "url": "https://research-tools.mun.ca/funding/opportunities/education-and-simulation-in-anesthesia-section-research-grant/",
+   "description": "Section grants will vary in their availability year by year. The awards available for each application cycle will be announced clearly each fall on the CAS’s Research Program website.",
+   "funder": "Canadian Anesthesia Society",
+   "via": "Memorial University",
+   "source_id": "mun-rfd",
+   "source_name": "Memorial University – Research Funding Database",
+   "region": "Atlantic",
+   "kind": "Call",
+   "categories": [
+    "Research"
+   ],
+   "audience": [],
+   "deadline": "2027-01-10",
+   "status": "open",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "9158d9941d3f1c37",
+   "title": "Brain Tumour Research Fellowship",
+   "url": "https://research-tools.mun.ca/funding/opportunities/brain-tumour-research-fellowship/",
+   "description": "Fellowships are awarded on a bi-annual basis and offer funds to cover salary and lab expenses for two years ($50,000 each year). Fellowships accelerate movement towards our vision to find the cause of and cure for brain tumours while improving the quality of life for those affected – and in recognition of the critical need for increased focus on brain tumour research.",
+   "funder": "Brain Tumour Foundation of Canada",
+   "via": "Memorial University",
+   "source_id": "mun-rfd",
+   "source_name": "Memorial University – Research Funding Database",
+   "region": "Atlantic",
+   "kind": "Call",
+   "categories": [
+    "Research",
+    "Startups & spin-offs",
+    "Talent & internships"
+   ],
+   "audience": [
+    "Students & trainees"
+   ],
+   "deadline": "2027-02-12",
+   "status": "open",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "666d6de5ea476793",
+   "title": "Allison Dunn Elevation Grants in GBM Research",
+   "url": "https://research-tools.mun.ca/funding/opportunities/allison-dunn-elevation-grants-in-gbm-research/",
+   "description": "The Allison Dunn Elevation Grants in GBM Research support outstanding researchers across Canada dedicated to advancing glioblastoma research and improving the lives of people affected by this disease.",
+   "funder": "Brain Tumour Foundation of Canada",
+   "via": "Memorial University",
+   "source_id": "mun-rfd",
+   "source_name": "Memorial University – Research Funding Database",
+   "region": "Atlantic",
+   "kind": "Call",
+   "categories": [
+    "Research",
+    "Health & life sciences"
+   ],
+   "audience": [
+    "Universities"
+   ],
+   "deadline": "2027-02-12",
+   "status": "open",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
    "id": "f2501fafcb215030",
    "title": "WAGE – Preventing and Addressing Gender-Based Violence",
    "url": "https://research-tools.mun.ca/funding/opportunities/preventing-and-addressing-gender-based-violence/",
-   "description": "Women and Gender Equality Canada (WAGE) works to advance equality with respect to sex, sexual orientation, and gender identity or expression through the inclusion of people of all genders, including women, in Canada’s economic, social, and political life.",
+   "description": "",
    "funder": "Government of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -447,7 +551,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -455,7 +559,7 @@
    "id": "e60671959950f0f3",
    "title": "The Leona M. and Harry B. Helmsley Charitable Trust’s (Helmsley) Type 1 Diabetes (T1D) Program – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/the-leona-m-and-harry-b-helmsley-charitable-trusts-helmsley-type-1-diabetes-t1d-program-full-application/",
-   "description": "The Leona M. and Harry B. Helmsley Charitable Trust’s (Helmsley) Type 1 Diabetes (T1D) Program seeks to fund studies that aim to investigate disease progression in individuals identified with a single islet autoantibody – with a focus on being able to apply learnings clinically.",
+   "description": "",
    "funder": "The Leona M. and Harry B. Helmsley Charitable Trust",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -463,8 +567,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Health & life sciences"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-03-31",
@@ -472,7 +575,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -480,7 +583,7 @@
    "id": "8b97a88954caeb23",
    "title": "The Leona M. and Harry B. Helmsley Charitable Trust’s (Helmsley) Type 1 Diabetes (T1D) Program – Concept Note",
    "url": "https://research-tools.mun.ca/funding/opportunities/the-leona-m-and-harry-b-helmsley-charitable-trusts-helmsley-type-1-diabetes-concept-note-t1d-program/",
-   "description": "Memorial Deadline: RIS Review not required for Concept Notes stage.",
+   "description": "",
    "funder": "The Leona M. and Harry B. Helmsley Charitable Trust",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -496,7 +599,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -504,7 +607,7 @@
    "id": "69d26d2b4965f237",
    "title": "Team Grant : Pan-Canadian 2S/LGBTQI+ Knowledge-to-Action Hub",
    "url": "https://research-tools.mun.ca/funding/opportunities/team-grant-pan-canadian-2s-lgbtqi-knowledge-to-action-hub/",
-   "description": "This funding opportunity seeks to provide funding for a national, enabling infrastructure that supports evidence synthesis, equitable knowledge‑to‑action, and responsible data stewardship across sectors.",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -512,8 +615,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Infrastructure & equipment"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-04-07",
@@ -521,7 +623,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -529,7 +631,7 @@
    "id": "4e65cfb93d97679c",
    "title": "Shaping the future of the Project Grant program: Call for expressions of interest",
    "url": "https://cihr-irsc.gc.ca/e/54920.html",
-   "description": "As the year draws to a close, we would like to thank everyone who has contributed to our conversation about the future of the Project Grant program.",
+   "description": "December 17, 2026",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr",
@@ -546,7 +648,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -573,7 +675,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -603,7 +705,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -627,7 +729,7 @@
    "published": "2026-12-15T10:55:19-05:00",
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -654,7 +756,7 @@
    "published": "2026-12-16T12:08:09",
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -662,7 +764,7 @@
    "id": "dbf3e94dcd82d259",
    "title": "Cancer Research Society (CRS) Operating Grants – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/cancer-research-society-crs-operating-grants-full-application/",
-   "description": "The Operating Grant program from the Cancer Research Society funds some of the most promising research projects in Canada. It supports researchers whose work advances essential knowledge to better prevent, detect, and treat all types of cancer.",
+   "description": "",
    "funder": "Cancer Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -672,15 +774,13 @@
    "categories": [
     "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": "2027-02-11",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -688,7 +788,7 @@
    "id": "5ecdcf7c4c710c00",
    "title": "CTN+ Postdoctoral Fellows Program",
    "url": "https://research-tools.mun.ca/funding/opportunities/ctn-postdoctoral-fellows-program/",
-   "description": "The CIHR Pan-Canadian Network for HIV and STBBI Clinical Trials Research (CTN+) is a nationally funded partnership committed to developing treatments, prevention and a cure for HIV, hepatitis C and other sexually transmitted and blood-borne infections (STBBIs) and related health conditions through the conduct of scientifically sound and ethical clinical research. Sponsored by the Canadian…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -697,9 +797,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
-    "Talent & internships",
-    "Health & life sciences"
+    "Talent & internships"
    ],
    "audience": [
     "Universities",
@@ -710,7 +808,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -718,7 +816,7 @@
    "id": "4b68c67272d47cf7",
    "title": "CIRA’s Net Good Grants",
    "url": "https://research-tools.mun.ca/funding/opportunities/ciras-net-good-grants/",
-   "description": "CIRA Net Good Grants empower organizations across the country to do the critical work to close Canada’s digital divides in connectivity, online safety and internet policy.",
+   "description": "",
    "funder": "Canadian Internet Registration Authority (CIRA)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -726,19 +824,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Talent & internships",
-    "AI & digital"
+    "Research"
    ],
-   "audience": [
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": "2027-03-10",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -746,7 +840,7 @@
    "id": "66460e1dc27b6b85",
    "title": "Brain Canada’s Northern Extremes (NEXT) Brain Research Program – Monitoring Cognitive Readiness in the Arctic – Registration",
    "url": "https://research-tools.mun.ca/funding/opportunities/brain-canadas-northern-extremes-next-brain-research-program-monitoring-cognitive-readiness-in-the-arctic-registration/",
-   "description": "In the Arctic, military personnel can face various stressors such as sleep loss, cold temperatures, dehydration, physical exertion, exposure to toxic emissions, repetitive low-level blast, and sub-concussive forces. Collectively, these stressors may impose acute to cumulative effects on cognitive readiness – the potential of military personnel to perform cognitive tasks in complex and…",
+   "description": "",
    "funder": "Brain Canada Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -754,9 +848,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Clean tech & climate",
-    "Defence & dual-use"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-01-15",
@@ -764,7 +856,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -772,7 +864,7 @@
    "id": "6d3a32c915f8f136",
    "title": "Brain Canada’s Northern Extremes (NEXT) Brain Research Program – Monitoring Cognitive Readiness in the Arctic – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/brain-canadas-northern-extremes-next-brain-research-program-monitoring-cognitive-readiness-in-the-arctic-full-application/",
-   "description": "In the Arctic, military personnel can face various stressors such as sleep loss, cold temperatures, dehydration, physical exertion, exposure to toxic emissions, repetitive low-level blast, and sub-concussive forces. Collectively, these stressors may impose acute to cumulative effects on cognitive readiness – the potential of military personnel to perform cognitive tasks in complex and…",
+   "description": "",
    "funder": "Brain Canada Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -780,9 +872,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Clean tech & climate",
-    "Defence & dual-use"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-01-25",
@@ -790,7 +880,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -798,7 +888,7 @@
    "id": "6dce200bef303228",
    "title": "Atlantic Salmon Protection, Investment, Restoration and Enhancement (ASPIRE) Fund – EOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/atlantic-salmon-protection-investment-restoration-and-enhancement-aspire-fund-eoi/",
-   "description": "This fund is also aligned to support Canada’s Conservation Commitments to the North Atlantic Salmon Conservation Organization (NASCO).",
+   "description": "",
    "funder": "Fisheries and Oceans Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -814,7 +904,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -822,7 +912,7 @@
    "id": "0333bc43dd07b7d5",
    "title": "uArctic Indigenous and Northern Collaborative Research and Education Engagement Fund (Stream A: Two-Year Projects)",
    "url": "https://research-tools.mun.ca/funding/opportunities/indigenous-and-northern-collaborative-research-and-education-engagement-fund-stream-a-two-year-projects/",
-   "description": "",
+   "description": "Applicants planning to engage with Indigenous communities and groups should contact the Office of the Special Advisor on Indigenous Affairs at indigenousaffairs@mun.ca prior to application submission.",
    "funder": "Tri-agency Institutional Programs Secretariat (TIPS)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -839,7 +929,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -847,7 +937,7 @@
    "id": "a399eef5f4bd57f2",
    "title": "UARCTIC Indigenous and Northern Relationship Development Fund",
    "url": "https://research-tools.mun.ca/funding/opportunities/uarctic-indigenous-and-northern-relationship-development-fund/",
-   "description": "",
+   "description": "Applicants planning to engage with Indigenous communities and groups should contact the Office of the Special Advisor on Indigenous Affairs at indigenousaffairs@mun.ca prior to application submission.",
    "funder": "uArctic",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -863,7 +953,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -885,7 +975,7 @@
    "published": "2026-12-14T15:38:32-05:00",
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -893,7 +983,7 @@
    "id": "12773e5590431ab7",
    "title": "Scale-up Hub Benelux",
    "url": "https://investnovascotia.ca/incentives-programs-services/scale-hub-benelux",
-   "description": "",
+   "description": "Unlock strategic market access in Belgium, the Netherlands, and Luxembourg through Scale-up Hub Benelux — a tailored scale-up program designed for high-growth Atlantic Canadian companies.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -903,13 +993,15 @@
    "categories": [
     "SME & business"
    ],
-   "audience": [],
+   "audience": [
+    "Industry & SMEs"
+   ],
    "deadline": null,
-   "status": "unknown",
+   "status": "closed",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -933,7 +1025,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -941,7 +1033,7 @@
    "id": "b95dc939ee65a2ff",
    "title": "NFRF Transformation 2028 Competition – NOI and webinars",
    "url": "https://research-tools.mun.ca/funding/opportunities/nfrf-transformation-2027-competition-noi-and-webinars/",
-   "description": "",
+   "description": "RIS will be offering support with application development for this opportunity. Prospective applicants are encouraged to contact Jennifer Stevens ( v5js@mun.ca ) or Amanda Crompton ( ajcrompt@mun.ca ) early during the development process to discuss the services available to them.",
    "funder": "Tri-agency Institutional Programs Secretariat (TIPS)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -957,7 +1049,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -965,7 +1057,7 @@
    "id": "b4595e87846daf36",
    "title": "NFRF Transformation 2028 Competition – Letter of Intent (Stage 2 of 3)",
    "url": "https://research-tools.mun.ca/funding/opportunities/nfrf-transformation-2027-competition-letter-of-intent-stage-2-of-3/",
-   "description": "",
+   "description": "RIS will be offering support with application development for this opportunity. Prospective applicants are encouraged to contact Jennifer Stevens ( v5js@mun.ca ) or Amanda Crompton ( ajcrompt@mun.ca ) early during the development process to discuss the services available to them.",
    "funder": "Tri-agency Institutional Programs Secretariat (TIPS)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -981,7 +1073,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -989,7 +1081,7 @@
    "id": "5ad76077ab301d69",
    "title": "NFRF Transformation 2028 Competition – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/nfrf-transformation-2027-competition-full-application/",
-   "description": "",
+   "description": "RIS will be offering support with application development for this opportunity. Prospective applicants are encouraged to contact Jennifer Stevens ( v5js@mun.ca ) or Amanda Crompton ( ajcrompt@mun.ca ) early during the development process to discuss the services available to them.",
    "funder": "Tri-agency Institutional Programs Secretariat (TIPS)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1005,7 +1097,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1031,7 +1123,7 @@
    "published": "2026-12-10T11:00:00-05:00",
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1039,7 +1131,7 @@
    "id": "4880145981853a90",
    "title": "2028 Transformation Competition",
    "url": "https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/transformation/2028/competition-concours-eng.aspx",
-   "description": "",
+   "description": "Funding opportunity description for the 2028 Transformation Competition",
    "funder": "Tri-agency (NFRF)",
    "via": null,
    "source_id": "nfrf",
@@ -1055,7 +1147,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1082,7 +1174,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1090,7 +1182,7 @@
    "id": "9e12c83cc6a13581",
    "title": "Osler Library Travel Awards",
    "url": "https://research-tools.mun.ca/funding/opportunities/osler-library-travel-awards/",
-   "description": "The Osler Library of the History of Medicine (McGill University, Montreal, Canada) offers a number of research awards to support travel to use the library’s collections. All work for this award session must be completed at some time in the year running 1 May 2027 – 30 April 2028, inclusive. Applications for 2027-2028 are due on 31 January 2027.",
+   "description": "",
    "funder": "Osler Library of The History of Medicine",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1100,15 +1192,13 @@
    "categories": [
     "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": "2027-01-31",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1116,7 +1206,7 @@
    "id": "ef792acf1ad952c0",
    "title": "OFI Seed Fund",
    "url": "https://research-tools.mun.ca/funding/opportunities/ofi-seed-fund/",
-   "description": "NOTE: Due to the limited amount of Seed Fund budget available for this year’s competition, only one application will be accepted per eligible grant holder (faculty member).",
+   "description": "",
    "funder": "Ocean Frontier Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1126,15 +1216,13 @@
    "categories": [
     "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": "2027-02-01",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1142,7 +1230,7 @@
    "id": "14b4bca60ffe95c3",
    "title": "Molly Towell Perinatal Research Foundation Fellowship grant",
    "url": "https://research-tools.mun.ca/funding/opportunities/molly-towell-perinatal-research-foundation-fellowship-grant/",
-   "description": "MTPRF fellowships provide support for clinical or basic science, post-doctorals with a MD, PhD or equivalent degree who wish to acquire further training and experience in basic biomedical research in preparation for a career in academic medicine.",
+   "description": "",
    "funder": "Molly Towell Perinatal Research Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1151,11 +1239,9 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Talent & internships",
-    "Health & life sciences"
+    "Talent & internships"
    ],
    "audience": [
-    "Universities",
     "Students & trainees"
    ],
    "deadline": "2027-03-19",
@@ -1163,7 +1249,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1189,7 +1275,7 @@
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "775e716e5e5cc1cf",
@@ -1212,7 +1298,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1237,7 +1323,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1245,7 +1331,7 @@
    "id": "cb3dacbdafe31088",
    "title": "JTC 2027: Transforming the Health and Care Workforce for Sustainable and Resilient Systems – Pre-Proposal",
    "url": "https://research-tools.mun.ca/funding/opportunities/jtc-2027-transforming-the-health-and-care-workforce-for-sustainable-and-resilient-systems-pre-proposal/",
-   "description": "CIHR’s Institute of Aging and Institute of Health Services and Policy Research are partnering on the fifth joint transnational call of the European Partnership on Transforming Health and Care Systems (THCS), Transforming the Health and Care Workforce for Sustainable and Resilient Systems. This call aims to explore innovative approaches to addressing the growing pressures and demands on health…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1254,7 +1340,6 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
     "Clean tech & climate",
     "Health & life sciences"
    ],
@@ -1264,7 +1349,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1272,7 +1357,7 @@
    "id": "8b9d0bb62777010b",
    "title": "JTC 2027: Transforming the Health and Care Workforce for Sustainable and Resilient Systems – Full Proposal",
    "url": "https://research-tools.mun.ca/funding/opportunities/jtc-2027-transforming-the-health-and-care-workforce-for-sustainable-and-resilient-systems-full-proposal/",
-   "description": "CIHR’s Institute of Aging and Institute of Health Services and Policy Research are partnering on the fifth joint transnational call of the European Partnership on Transforming Health and Care Systems (THCS), Transforming the Health and Care Workforce for Sustainable and Resilient Systems. This call aims to explore innovative approaches to addressing the growing pressures and demands on health…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1281,7 +1366,6 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
     "Clean tech & climate",
     "Health & life sciences"
    ],
@@ -1291,7 +1375,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1320,7 +1404,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1345,7 +1429,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1369,7 +1453,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1396,7 +1480,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1404,7 +1488,7 @@
    "id": "d09559e9e836c63b",
    "title": "Brain Tumour Research Studentships",
    "url": "https://research-tools.mun.ca/funding/opportunities/brain-tumour-research-studentships/",
-   "description": "These awards offer undergraduate and medical students across Canada an opportunity to make a meaningful difference in the lives of people affected by a brain tumour while gaining valuable hands-on research experience.",
+   "description": "",
    "funder": "Brain Tumour Foundation of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1413,8 +1497,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Talent & internships",
-    "Health & life sciences"
+    "Talent & internships"
    ],
    "audience": [
     "Students & trainees"
@@ -1424,7 +1507,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1432,7 +1515,7 @@
    "id": "733edd88f8f84d35",
    "title": "2027 IHSPR-CAHSPR Health Services & Policy Research Impact Award",
    "url": "https://research-tools.mun.ca/funding/opportunities/2027-ihspr-cahspr-health-services-policy-research-impact-award/",
-   "description": "The award aims to recognize HSPR that has made an impact by demonstrably contributing to the transformation of health systems, improving people’s lives, and/or generating social or economic benefit. HSPR impact examples include, but are not limited to, research that has moved beyond publication to influence policy, improve service delivery, advance health equity, or contribute to economic and…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1449,7 +1532,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1457,7 +1540,7 @@
    "id": "498e9015dcc88989",
    "title": "2027 BHCRI Summer Studentships",
    "url": "https://research-tools.mun.ca/funding/opportunities/2027-bhcri-summer-studentships/",
-   "description": "The Beatrice Hunter Cancer Research Institute (BHCRI) Summer Studentships provide undergraduate students with opportunities to explore oncology and gain hands-on experience in cancer-related research. The 2027 competition will offer four studentships, ranging from $5,000 to $7,500, to support students conducting cancer-related research projects at recognized institutions in Atlantic Canada.",
+   "description": "",
    "funder": "Beatrice Hunter Cancer Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1469,7 +1552,6 @@
     "Talent & internships"
    ],
    "audience": [
-    "Universities",
     "Students & trainees"
    ],
    "deadline": "2027-02-05",
@@ -1477,7 +1559,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1485,7 +1567,7 @@
    "id": "ce9ead0fd5cf18ed",
    "title": "Ralph McGinn Postdoctoral Fellowships",
    "url": "https://research-tools.mun.ca/funding/opportunities/ralph-mcginn-postdoctoral-fellowships/",
-   "description": "",
+   "description": "The Ralph McGinn Postdoctoral Fellowships aim to foster the development of occupational health and safety (OHS) research expertise in Canada. They support recent PhD graduates who are training for careers as independent researchers in academia related to occupational health and safety or work disability.",
    "funder": "WorkSafeBC",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1494,7 +1576,8 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Talent & internships"
+    "Talent & internships",
+    "Health & life sciences"
    ],
    "audience": [
     "Universities",
@@ -1505,7 +1588,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1513,7 +1596,7 @@
    "id": "bc8b5b25dfdff3ab",
    "title": "Pediatric Blood Cancer Research Innovation Grant – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/pediatric-blood-cancer-research-innovation-grant-loi/",
-   "description": "",
+   "description": "Canadian researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Pediatric Blood Cancer Research Innovation Grant competition. This grant is designed to provide funding up to a maximum of $100,000 per year for two years.",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1523,13 +1606,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1537,7 +1622,7 @@
    "id": "9e21b5e43e61de38",
    "title": "Pediatric Blood Cancer Research Innovation Grant – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/pediatric-blood-cancer-research-innovation-grant-full-application/",
-   "description": "",
+   "description": "Canadian researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Pediatric Blood Cancer Research Innovation Grant competition. This grant is designed to provide funding up to a maximum of $100,000 per year for two years.",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1547,13 +1632,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": "2027-02-10",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1561,7 +1648,7 @@
    "id": "71b2bfe2ac9f2b6d",
    "title": "Operating Grant : EUP OHAMR Joint Transnational Call 2027 (European Partnership on One Health Antimicrobial Resistance (EUP OHAMR) : JTC 2027) – Pre-Proposal",
    "url": "https://research-tools.mun.ca/funding/opportunities/operating-grant-eup-ohamr-joint-transnational-call-2027-european-partnership-on-one-health-antimicrobial-resistance-eup-ohamr-jtc-2027-pre-proposal/",
-   "description": "",
+   "description": "Antimicrobial resistance (AMR) is a growing global health threat that affects humans, animals, plants and ecosystems. Addressing AMR requires coordinated, interdisciplinary, and international research efforts that advance understanding of how resistance emerges, persists, and spreads across sectors and borders.",
    "funder": "Canadian Institute of Health Research (CIHR), European Partnership on One Health Antimicrobial Resistance",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1571,15 +1658,19 @@
    "categories": [
     "Research",
     "Industry partnership",
+    "Talent & internships",
+    "International",
     "Health & life sciences"
    ],
-   "audience": [],
+   "audience": [
+    "Students & trainees"
+   ],
    "deadline": "2027-02-01",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1587,7 +1678,7 @@
    "id": "7e8e0269d17cff9f",
    "title": "Operating Grant : EUP OHAMR Joint Transnational Call 2027 (European Partnership on One Health Antimicrobial Resistance (EUP OHAMR) : JTC 2027) – Full Proposal",
    "url": "https://research-tools.mun.ca/funding/opportunities/operating-grant-eup-ohamr-joint-transnational-call-2027-european-partnership-on-one-health-antimicrobial-resistance-eup-ohamr-jtc-2027-full-proposal/",
-   "description": "",
+   "description": "Antimicrobial resistance (AMR) is a growing global health threat that affects humans, animals, plants and ecosystems. Addressing AMR requires coordinated, interdisciplinary, and international research efforts that advance understanding of how resistance emerges, persists, and spreads across sectors and borders.",
    "funder": "Canadian Institute of Health Research (CIHR), European Partnership on One Health Antimicrobial Resistance",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1597,15 +1688,19 @@
    "categories": [
     "Research",
     "Industry partnership",
+    "Talent & internships",
+    "International",
     "Health & life sciences"
    ],
-   "audience": [],
+   "audience": [
+    "Students & trainees"
+   ],
    "deadline": "2027-06-23",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1667,7 +1762,7 @@
    "id": "3ee47d197d1782ea",
    "title": "LLSC Operating Grant – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/llsc-operating-grant-loi/",
-   "description": "",
+   "description": "Canadian blood cancer researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Operating Grant Program Competition. This is a two-year grant designed to provide funding to research that may ultimately lead to a significant change in the understanding, diagnosis, or treatment of blood cancers. The Operating Grant will provide funding up to a maximum of…",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1677,13 +1772,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1691,7 +1788,7 @@
    "id": "91f635d499b9a713",
    "title": "LLSC Operating Grant – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/llsc-operating-grant-full-application/",
-   "description": "",
+   "description": "Canadian blood cancer researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Operating Grant Program Competition. This is a two-year grant designed to provide funding to research that may ultimately lead to a significant change in the understanding, diagnosis, or treatment of blood cancers. The Operating Grant will provide funding up to a maximum of…",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1701,13 +1798,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": "2027-02-03",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1736,7 +1835,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1765,7 +1864,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1903,7 +2002,7 @@
    "id": "dc62df6945c82dd0",
    "title": "CAIRE Knowledge Dissemination Bursary",
    "url": "https://research-tools.mun.ca/funding/opportunities/caire-knowledge-dissemination-bursary/",
-   "description": "",
+   "description": "Up to $5,000 goes toward knowledge translation or partnership development activities for immunization research and evaluation projects.",
    "funder": "Canadian Alliance for Immunization Research, Evaluation and Education (CAIRE)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1911,7 +2010,8 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research"
+    "Research",
+    "Industry partnership"
    ],
    "audience": [],
    "deadline": null,
@@ -1919,7 +2019,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1927,7 +2027,7 @@
    "id": "bc633fe4f200674c",
    "title": "Blood Cancer Quality of Life Grant – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/blood-cancer-quality-of-life-grant-loi/",
-   "description": "",
+   "description": "Canadian researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Blood Cancer Quality of Life Grant Program Competition. This is a two-year grant designed to provide funding up to a maximum of $75,000 per year for two years.",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1937,13 +2037,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1951,7 +2053,7 @@
    "id": "941b15c0cad28d26",
    "title": "Blood Cancer Quality of Life Grant – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/blood-cancer-quality-of-life-grant-full-application/",
-   "description": "",
+   "description": "Canadian researchers are invited to submit proposals to The Leukemia & Lymphoma Society of Canada (LLSC)’s Blood Cancer Quality of Life Grant Program Competition. This is a two-year grant designed to provide funding up to a maximum of $75,000 per year for two years.",
    "funder": "Leukemia and Lymphoma Society",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -1961,13 +2063,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": "2027-02-10",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -1994,7 +2098,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2002,7 +2106,7 @@
    "id": "0f41cf360aaa62a1",
    "title": "Travel Awards – Institute Community Support",
    "url": "https://research-tools.mun.ca/funding/opportunities/travel-awards-institute-community-support/",
-   "description": "Through the Institute Community Support (ICS) Program, CIHR Institutes and Initiatives are launching the ICS Travel Awards competition for master’s and doctoral students, postdoctoral fellows, early career researchers, and knowledge users to present their own research at national and international meetings, workshops, or conferences.",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2010,20 +2114,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Talent & internships",
-    "International"
+    "Research"
    ],
-   "audience": [
-    "Universities",
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2031,7 +2130,7 @@
    "id": "6ad19e87ff6c082b",
    "title": "Sustainable Agriculture Research Initiative",
    "url": "https://research-tools.mun.ca/funding/opportunities/sustainable-agriculture-research-initiative/",
-   "description": "Please note: Applicants must read the full Connection Grants funding opportunity description, complete the Connection Grants application form and follow the accompanying instructions .",
+   "description": "",
    "funder": "Social Sciences and Humanities Research Council (SSHRC)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2040,18 +2139,15 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "SME & business",
     "Clean tech & climate"
    ],
-   "audience": [
-    "Industry & SMEs"
-   ],
+   "audience": [],
    "deadline": "2027-02-01",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2059,7 +2155,7 @@
    "id": "a24aa9171c2d4cd1",
    "title": "Notice of Upcoming Funding Opportunity: Operating Grant: Advancing a Life Course Approach to Menopause Research",
    "url": "https://cihr-irsc.gc.ca/e/54865.html",
-   "description": "The Canadian Institutes of Health Research (CIHR) and partners are pleased to announce the upcoming launch of the Menopause and Our Health Initiative, including its first funding opportunity: Operating Grant: Advancing a Life Course Approach to Menopause Research . This funding opportunity is co-led by CIHR's Institutes of Gender and Health (IGH) and Indigenous Peoples' Health (IIPH) in…",
+   "description": "",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr-upcoming",
@@ -2067,9 +2163,8 @@
    "region": "National",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership",
-    "Health & life sciences"
+    "Health & life sciences",
+    "Research"
    ],
    "audience": [],
    "deadline": null,
@@ -2077,7 +2172,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2085,7 +2180,7 @@
    "id": "852c3250299b090f",
    "title": "Jen Johnston Prize for Research Excellence",
    "url": "https://research-tools.mun.ca/funding/opportunities/jen-johnston-prize-for-research-excellence/",
-   "description": "Celebrating outstanding trainee-led cancer research, applications and nominations are open for the 2026 Jen Johnston Prize for Research Excellence. This annual award honors the legacy of Jen Johnston by recognizing exceptional published work (sole or co-first author) by BHCRI trainees. The winning trainee will present their research at BHCRI’s upcoming Spring 2027 Bi-Annual Conference.",
+   "description": "",
    "funder": "Beatrice Hunter Cancer Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2093,18 +2188,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Talent & internships"
+    "Research"
    ],
-   "audience": [
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2112,7 +2204,7 @@
    "id": "6892b55c36981a64",
    "title": "COVID-19 burden and benefit of vaccination in individuals at increased risk RFP",
    "url": "https://research-tools.mun.ca/funding/opportunities/covid-19-burden-and-benefit-of-vaccination-in-individuals-at-increased-risk-rfp/",
-   "description": "Pfizer Global Medical Grants (GMG) supports the global healthcare community’s independent initiatives (e.g., research, quality improvement, or education) to improve patient outcomes in areas of unmet medical need that are aligned with Pfizer’s medical and/or scientific strategies.",
+   "description": "",
    "funder": "Pfizer Inc",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2120,9 +2212,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "International",
-    "Health & life sciences"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-01-14",
@@ -2130,7 +2220,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2159,7 +2249,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2213,7 +2303,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2240,7 +2330,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2319,7 +2409,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2352,7 +2442,7 @@
    "id": "043ce9b9ddad19b6",
    "title": "Patient Voices in Research – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/patient-voices-in-research-loi/",
-   "description": "",
+   "description": "Developed in collaboration with the MOHCCN’s Patient Working Group, the Patient Voices in Research award supports high-quality research addressing priorities identified by people with lived experience of cancer.",
    "funder": "Terry Fox Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2360,7 +2450,8 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research"
+    "Research",
+    "Industry partnership"
    ],
    "audience": [],
    "deadline": null,
@@ -2368,7 +2459,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2376,7 +2467,7 @@
    "id": "f1e555f808b01983",
    "title": "Patient Voices in Research Initiative – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/patient-voices-in-research-initiative-full-application/",
-   "description": "",
+   "description": "Developed in collaboration with the MOHCCN’s Patient Working Group, the Patient Voices in Research award supports high-quality research addressing priorities identified by people with lived experience of cancer.",
    "funder": "Terry Fox Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2384,7 +2475,8 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research"
+    "Research",
+    "Industry partnership"
    ],
    "audience": [],
    "deadline": "2027-02-01",
@@ -2392,7 +2484,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2421,7 +2513,7 @@
    "published": null,
    "content_hash": "60eb24d5549ccff06552d55fba17112bb83008cb",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2446,7 +2538,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2471,7 +2563,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2497,7 +2589,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2505,7 +2597,7 @@
    "id": "dffa14bfb8bb5225",
    "title": "Notice of Upcoming Funding Opportunity: Team Grant – GACD 2027: Implementation research focused on strategies targeting chronic non-communicable diseases (NCD) in children and young people",
    "url": "https://cihr-irsc.gc.ca/e/54858.html",
-   "description": "The Canadian Institutes of Health Research (CIHR) is pleased to announce the upcoming launch of the Team Grant – GACD 2027: Implementation research focused on strategies targeting chronic non-communicable diseases (NCD) in children and young people. This funding opportunity is led by the Global Alliance for Chronic Diseases (GACD), in partnership with CIHR’s Institute of Musculoskeletal Health…",
+   "description": "",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr-upcoming",
@@ -2514,9 +2606,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
     "Talent & internships",
-    "International",
     "Health & life sciences"
    ],
    "audience": [],
@@ -2525,7 +2615,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2551,7 +2641,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2559,7 +2649,7 @@
    "id": "86597ec1baeb679a",
    "title": "Notice of Upcoming Funding Opportunity: Pan-Canadian 2S/LGBTQI+ Knowledge-to-Action Hub",
    "url": "https://cihr-irsc.gc.ca/e/54836.html",
-   "description": "This funding opportunity is now available on ResearchNet . Application deadline: April 7, 2027",
+   "description": "",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr-launched",
@@ -2576,7 +2666,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2584,57 +2674,7 @@
    "id": "edb50369eacbd7b5",
    "title": "Notice of Upcoming Funding Opportunity: Nursing in Indigenous Research in Action (NIRA) Chairs Funding Opportunity",
    "url": "https://cihr-irsc.gc.ca/e/54780.html",
-   "description": "",
-   "funder": "Canadian Institutes of Health Research",
-   "via": null,
-   "source_id": "cihr-launched",
-   "source_name": "CIHR – launched funding opportunities",
-   "region": "National",
-   "kind": "Call",
-   "categories": [
-    "Health & life sciences",
-    "Research"
-   ],
-   "audience": [],
-   "deadline": null,
-   "status": "unknown",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
-   "updated": null,
-   "active": true
-  },
-  {
-   "id": "4ec17792456c333a",
-   "title": "Notice of Upcoming Funding Opportunity: National Cancer Data and Bio-Resource Coordinating Hub Team Grants",
-   "url": "https://cihr-irsc.gc.ca/e/54777.html",
-   "description": "",
-   "funder": "Canadian Institutes of Health Research",
-   "via": null,
-   "source_id": "cihr-launched",
-   "source_name": "CIHR – launched funding opportunities",
-   "region": "National",
-   "kind": "Call",
-   "categories": [
-    "Health & life sciences",
-    "Research"
-   ],
-   "audience": [],
-   "deadline": null,
-   "status": "unknown",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
-   "updated": null,
-   "active": true
-  },
-  {
-   "id": "f5583481c8dae0b8",
-   "title": "Notice of Upcoming Funding Opportunity: Health System Impact (HSI) Fellowship",
-   "url": "https://cihr-irsc.gc.ca/e/53708.html",
-   "description": "",
+   "description": "The Canadian Institutes of Health Research (CIHR) and partners are pleased to announce the upcoming launch of an expanded Nursing in Indigenous Research in Action (NIRA) Chairs Program Funding Opportunity, formerly known as the Indigenous Research Chairs in Nursing Initiative. This expanded program builds on the success and learnings of the original initiative, while creating new opportunities…",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr-launched",
@@ -2643,6 +2683,60 @@
    "kind": "Call",
    "categories": [
     "Research",
+    "Industry partnership",
+    "Health & life sciences"
+   ],
+   "audience": [],
+   "deadline": null,
+   "status": "unknown",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "4ec17792456c333a",
+   "title": "Notice of Upcoming Funding Opportunity: National Cancer Data and Bio-Resource Coordinating Hub Team Grants",
+   "url": "https://cihr-irsc.gc.ca/e/54777.html",
+   "description": "The Canadian Institutes of Health Research (CIHR) is pleased to announce the upcoming launch of the National Cancer Data and Bio-Resource Coordinating Hub Team Grants. This funding opportunity is led by the CIHR Institute of Cancer Research (CIHR-ICR) with the Digital Research Alliance of Canada (the Alliance) as a mandatory applicant partner.",
+   "funder": "Canadian Institutes of Health Research",
+   "via": null,
+   "source_id": "cihr-launched",
+   "source_name": "CIHR – launched funding opportunities",
+   "region": "National",
+   "kind": "Call",
+   "categories": [
+    "Research",
+    "Industry partnership",
+    "Health & life sciences",
+    "AI & digital"
+   ],
+   "audience": [],
+   "deadline": null,
+   "status": "unknown",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "f5583481c8dae0b8",
+   "title": "Notice of Upcoming Funding Opportunity: Health System Impact (HSI) Fellowship",
+   "url": "https://cihr-irsc.gc.ca/e/53708.html",
+   "description": "The Health System Impact (HSI) Fellowship is led by CIHR’s Institute of Health Services and Policy Research (IHSPR) in partnership with CIHR’s Institute of Aging (IA), Institute of Cancer Research (ICR), Institute of Circulatory and Respiratory Health (ICRH), Institute of Gender and Health (IGH), Institute of Indigenous Peoples' Health (IIPH), Institute of Infection and Immunity (III), Institute…",
+   "funder": "Canadian Institutes of Health Research",
+   "via": null,
+   "source_id": "cihr-launched",
+   "source_name": "CIHR – launched funding opportunities",
+   "region": "National",
+   "kind": "Call",
+   "categories": [
+    "Research",
+    "Industry partnership",
     "Talent & internships",
     "Health & life sciences"
    ],
@@ -2654,7 +2748,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2679,7 +2773,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2687,7 +2781,7 @@
    "id": "b0616349a7ee9074",
    "title": "Notice of Upcoming Funding Opportunity for a Pan-Canadian Single Research Ethics Review Initiative",
    "url": "https://cihr-irsc.gc.ca/e/54768.html",
-   "description": "",
+   "description": "This is a notice of an upcoming funding opportunity that will replace the cancelled Pan-Canadian Single Research Ethics Review Initiative directed grant funding opportunity. After the launch of the directed grant opportunity in April 2026, CIHR received information that at least one other actor in the Canadian research ecosystem felt able to address all the objectives of the funding opportunity…",
    "funder": "Canadian Institutes of Health Research",
    "via": null,
    "source_id": "cihr-launched",
@@ -2704,7 +2798,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2730,7 +2824,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2756,7 +2850,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2781,7 +2875,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2805,7 +2899,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2813,7 +2907,7 @@
    "id": "fa60724699a3afef",
    "title": "Marathon of Hope Clinician Scientist Awards – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/marathon-of-hope-clinician-scientist-awards-loi/",
-   "description": "",
+   "description": "The MOHCCN Clinician-Scientist Awards provide promising early-career clinician-scientists with funding to pursue innovative precision oncology research while developing their careers as independent investigators.",
    "funder": "Terry Fox Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2829,7 +2923,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2837,7 +2931,7 @@
    "id": "fe0670470edc723b",
    "title": "Marathon of Hope Clinician Scientist Award – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/marathon-of-hope-clinician-scientist-award-full-application/",
-   "description": "",
+   "description": "The MOHCCN Clinician-Scientist Awards provide promising early-career clinician-scientists with funding to pursue innovative precision oncology research while developing their careers as independent investigators.",
    "funder": "Terry Fox Research Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2853,7 +2947,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2861,7 +2955,7 @@
    "id": "1341bd04eda73cda",
    "title": "Lung Ambition Awards",
    "url": "https://research-tools.mun.ca/funding/opportunities/lung-ambition-awards/",
-   "description": "",
+   "description": "Lung Cancer Canada is proud to announce that the 2027 Lung Ambition Awards – a Canadian-based lung cancer research award program – is now open for submissions! It is Lung Cancer Awareness Month and we are calling on Canadian researchers and clinicians to apply. The program will grant a total of $100,000 to two research teams working to improve the lives of people with lung cancer. The complete…",
    "funder": "Lung Cancer Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -2871,13 +2965,15 @@
    "categories": [
     "Research"
    ],
-   "audience": [],
+   "audience": [
+    "Universities"
+   ],
    "deadline": "2027-02-12",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2901,7 +2997,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2925,7 +3021,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2950,7 +3046,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -2975,7 +3071,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3000,7 +3096,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3029,7 +3125,7 @@
    "published": null,
    "content_hash": "6abcebeccf96f7f90f2eab5be2dace4565911623",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3058,7 +3154,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3084,7 +3180,7 @@
    "published": null,
    "content_hash": "7c08064d8dab47f05c651eee40fe87b79340e147",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3109,7 +3205,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3133,7 +3229,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3208,7 +3304,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3216,7 +3312,7 @@
    "id": "570cddb726a583a5",
    "title": "Health Care Foundation Grant",
    "url": "https://research-tools.mun.ca/funding/opportunities/health-care-foundation-grant/",
-   "description": "The Health Care Foundation contributes funds annually to support and encourage research in health care. The proposals can include either clinical research or research related to the organizational and administrative aspects of healthcare. Adult-based research will receive priority in decisions for funding available from the Health Care Foundation, as funding from the Janeway Children’s Hospital…",
+   "description": "",
    "funder": "Health Care Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3233,7 +3329,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3241,7 +3337,7 @@
    "id": "ae2c57038326e981",
    "title": "Global Affairs Canada Faculty Mobility for Partnership Building Program",
    "url": "https://research-tools.mun.ca/funding/opportunities/global-affairs-canada-faculty-mobility-for-partnership-building-program/",
-   "description": "Canada is expanding the Faculty Mobility for Partnership Building Program (FMPBP)’s eligibility to include all 27 European Union Member States, in addition to the existing eligible countries in Latin America and the Caribbean.",
+   "description": "",
    "funder": "Global Affairs Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3261,7 +3357,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3297,7 +3393,7 @@
    "id": "92a815de3f87501c",
    "title": "BWF Postdoctoral Enrichment Program",
    "url": "https://research-tools.mun.ca/funding/opportunities/bwf-postdoctoral-enrichment-program/",
-   "description": "The Burroughs Wellcome Fund is a private foundation that serves and strengthens society by nurturing a diverse group of leaders in biomedical sciences to improve human health through education and powering discovery in frontiers of greatest need.",
+   "description": "",
    "funder": "Burroughs Wellcome Fund",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3306,8 +3402,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Talent & internships",
-    "Health & life sciences"
+    "Talent & internships"
    ],
    "audience": [
     "Universities",
@@ -3318,7 +3413,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3344,7 +3439,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3368,7 +3463,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3393,7 +3488,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3401,7 +3496,7 @@
    "id": "5636655829d1f1a3",
    "title": "Cabot Martin Award for Research in Regional Policy and Development.",
    "url": "https://research-tools.mun.ca/funding/opportunities/cabot-martin-award-for-research-in-regional-policy-and-development/",
-   "description": "",
+   "description": "Funding can support modest projects or help launch larger research initiatives, with up to $20,000 for a one-year project. The award encourages research that informs decision-making and contributes to a stronger future for Newfoundland and Labrador.",
    "funder": "Memorial University of Newfoundland",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3417,7 +3512,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3445,7 +3540,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3453,7 +3548,7 @@
    "id": "efea9ca4b1b6a3c1",
    "title": "BWF Career Guidance for Trainees",
    "url": "https://research-tools.mun.ca/funding/opportunities/bwf-career-guidance-for-trainees/",
-   "description": "",
+   "description": "The Burroughs Wellcome Fund’s Career Guidance for Trainees (CGT) program supports innovative approaches to helping scientists prepare for meaningful and sustainable careers. Through grants of $15,000 to $25,000 , the program funds pilot projects that offer practical, affordable, and transferable models for improving career readiness.",
    "funder": "Burroughs Wellcome Fund",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3462,7 +3557,8 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Talent & internships"
+    "Talent & internships",
+    "Clean tech & climate"
    ],
    "audience": [
     "Students & trainees"
@@ -3472,7 +3568,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3480,7 +3576,7 @@
    "id": "2daa8d310043389a",
    "title": "World Cancer Research Fund Regular Grant Programme – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/world-cancer-research-fund-regular-grant-programme-loi/",
-   "description": "Each eligible organisation may submit a maximum of three applications per programme per funding round (a maximum of three to the Regular Grant Programme and another maximum of three to the INSPIRE Research Challenge). Memorial adjudication will be required if more than three applications per program are received.",
+   "description": "",
    "funder": "World Cancer Research Fund",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3496,7 +3592,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3504,7 +3600,7 @@
    "id": "4420bdd0e799df45",
    "title": "World Cancer Research Fund International INSPIRE Research Challenge",
    "url": "https://research-tools.mun.ca/funding/opportunities/world-cancer-research-fund-international-inspire-research-challenge/",
-   "description": "Each eligible organisation may submit a maximum of three applications per programme per funding round (a maximum of three to the Regular Grant Programme and another maximum of three to the INSPIRE Research Challenge). Memorial adjudication will be required if more than three applications per program are received.",
+   "description": "",
    "funder": "World Cancer Research Fund",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3524,7 +3620,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3549,7 +3645,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3600,7 +3696,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3625,7 +3721,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3650,7 +3746,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3675,7 +3771,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3683,7 +3779,7 @@
    "id": "10d9a3bb5e35beec",
    "title": "Turnbull-Tator Award in Spinal Cord Injury and Concussion Research",
    "url": "https://research-tools.mun.ca/funding/opportunities/turnbull-tator-award-in-spinal-cord-injury-and-concussion-research/",
-   "description": "Brain Canada and the Barbara Turnbull Foundation for Spinal Cord Research are pleased to launch the 2026 Turnbull-Tator Award in Spinal Cord Injury and Concussion Research .",
+   "description": "",
    "funder": "Barbara Turnbull Foundation for Spinal Cord Research, Brain Canada Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3699,7 +3795,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3729,7 +3825,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3754,7 +3850,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3804,7 +3900,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3829,7 +3925,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3854,7 +3950,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3880,7 +3976,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3888,7 +3984,7 @@
    "id": "c869902c1eaa1f6d",
    "title": "Nursing in Indigenous Research in Action (NIRA) Chairs 2027",
    "url": "https://research-tools.mun.ca/funding/opportunities/nursing-in-indigenous-research-in-action-nira-chairs-2027/",
-   "description": "RIS will be offering support with application development for this opportunity. Prospective applicants are encouraged to contact Dr. Jennifer Stevens (v5js@mun.ca) or Dr. Amanda Crompton (ajcrompt@mun.ca) early during the development process to discuss the services available to them.",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3904,7 +4000,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3930,7 +4026,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -3938,32 +4034,7 @@
    "id": "ec44f2f342642ef4",
    "title": "NL Support – Patient-Oriented Research Development Award",
    "url": "https://research-tools.mun.ca/funding/opportunities/patient-oriented-research-development-award/",
-   "description": "The purpose of the Development Award is to support the growth of patient-oriented research in health/social research areas where it has traditionally been difficult to grow this movement. These include:",
-   "funder": "Memorial University of Newfoundland",
-   "via": "Memorial University",
-   "source_id": "mun-rfd",
-   "source_name": "Memorial University – Research Funding Database",
-   "region": "Atlantic",
-   "kind": "Call",
-   "categories": [
-    "Research",
-    "Health & life sciences"
-   ],
-   "audience": [],
-   "deadline": "2026-12-31",
-   "status": "open",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
-   "updated": null,
-   "active": true
-  },
-  {
-   "id": "cb9e0a4d1175c173",
-   "title": "NL Support Patient/Public Engagement Enabling Fund",
-   "url": "https://research-tools.mun.ca/funding/opportunities/nl-support-patient-public-engagement-enabling-fund/",
-   "description": "The purpose of the Patient/Public Engagement Enabling Fund is to support the development of meaningful relationships between researchers and people with relevant lived/living experience to their project topic, especially in the context of patient-oriented research and evaluation. This fund is meant to support:",
+   "description": "",
    "funder": "Memorial University of Newfoundland",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -3973,15 +4044,37 @@
    "categories": [
     "Research"
    ],
-   "audience": [
-    "Universities"
+   "audience": [],
+   "deadline": "2026-12-31",
+   "status": "open",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "cb9e0a4d1175c173",
+   "title": "NL Support Patient/Public Engagement Enabling Fund",
+   "url": "https://research-tools.mun.ca/funding/opportunities/nl-support-patient-public-engagement-enabling-fund/",
+   "description": "",
+   "funder": "Memorial University of Newfoundland",
+   "via": "Memorial University",
+   "source_id": "mun-rfd",
+   "source_name": "Memorial University – Research Funding Database",
+   "region": "Atlantic",
+   "kind": "Call",
+   "categories": [
+    "Research"
    ],
+   "audience": [],
    "deadline": null,
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4006,7 +4099,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4031,7 +4124,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4056,7 +4149,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4082,7 +4175,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4110,7 +4203,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4135,7 +4228,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4160,7 +4253,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4168,7 +4261,7 @@
    "id": "bc6b67cdc8899e41",
    "title": "Call to advance research on AMR transmission – Pre-proposals",
    "url": "https://research-tools.mun.ca/funding/opportunities/call-to-advance-research-on-amr-transmission-pre-proposals/",
-   "description": "On 25 November, there will be a webinar for applicants interested in the EUP OHAMR JTC 2027. See website for registration.",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR), European Partnership on One Health Antimicrobial Resistance",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4184,7 +4277,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4192,7 +4285,7 @@
    "id": "5ac96ee1097777e4",
    "title": "Call to advance research on AMR transmission – Full proposals",
    "url": "https://research-tools.mun.ca/funding/opportunities/call-to-advance-research-on-amr-transmission-full-proposals/",
-   "description": "With an estimated total budget of €28 million, the EUP OHAMR Joint Transnational Call 2027 will bring together 33 funding organisations from 26 countries to support international research collaborations aimed at improving our understanding of antimicrobial resistance (AMR) transmission and developing effective strategies to prevent its emergence and spread across the One Health spectrum.",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR), European Partnership on One Health Antimicrobial Resistance",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4200,21 +4293,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership",
-    "Talent & internships",
-    "International",
-    "Health & life sciences"
+    "Research"
    ],
-   "audience": [
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": "2027-06-23",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4239,7 +4326,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4247,7 +4334,7 @@
    "id": "1b9597ae4eef7296",
    "title": "CIHR Catalyst Grant : AI-enabled technologies and Brain & Mental Health – Registration",
    "url": "https://research-tools.mun.ca/funding/opportunities/cihr-catalyst-grant-ai-enabled-technologies-and-brain-mental-health-registration/",
-   "description": "Canadian research on the impacts of AI-enabled general-purpose digital technologies on brain and mental health remains limited and methodologically constrained. Much of the current evidence relies on cross-sectional, observational, and self-reported data, limiting causal inference and obscuring the heterogeneous nature of digital experiences across platforms, content, contexts, and AI-enabled…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4265,7 +4352,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4273,7 +4360,7 @@
    "id": "5330bdd2e5ead238",
    "title": "CIHR Catalyst Grant : AI-enabled technologies and Brain & Mental Health – Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/cihr-catalyst-grant-ai-enabled-technologies-and-brain-mental-health-application/",
-   "description": "Canadian research on the impacts of AI-enabled general-purpose digital technologies on brain and mental health remains limited and methodologically constrained. Much of the current evidence relies on cross-sectional, observational, and self-reported data, limiting causal inference and obscuring the heterogeneous nature of digital experiences across platforms, content, contexts, and AI-enabled…",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4291,7 +4378,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4316,7 +4403,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4396,7 +4483,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4421,7 +4508,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4446,7 +4533,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4475,7 +4562,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4503,7 +4590,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4532,13 +4619,13 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "0f0a022d1d49affa",
    "title": "UArctic Chairs",
    "url": "https://research-tools.mun.ca/funding/opportunities/uarctic-chairs/",
-   "description": "UArctic Chairs are highly qualified academics who will serve as academic drivers in a broad area of relevance to the Arctic. They implement and drive collaborative actions in research and education among UArctic members and Thematic Networks , and build partnerships with the broader Arctic community.",
+   "description": "",
    "funder": "uArctic",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4546,8 +4633,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership"
+    "Research"
    ],
    "audience": [],
    "deadline": null,
@@ -4555,7 +4641,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4579,7 +4665,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4587,7 +4673,7 @@
    "id": "f9ff80cb63f79876",
    "title": "Trade Missions",
    "url": "https://investnovascotia.ca/incentives-programs-services/trade-missions",
-   "description": "For a nominal fee, we’ll take you into a market and provide you with an itinerary including:",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -4603,7 +4689,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4611,7 +4697,7 @@
    "id": "15f68e0ec78166f8",
    "title": "Trade Market Intelligence (TMI)",
    "url": "https://investnovascotia.ca/incentives-programs-services/trade-market-intelligence-tmi",
-   "description": "You can download the Guidelines by clicking the link on the sidebar under Related Documents.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -4627,7 +4713,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4651,7 +4737,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4714,7 +4800,7 @@
    "id": "9b04157900a68b88",
    "title": "Test Drives",
    "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/test-drives.html",
-   "description": "The Department of National Defence will put your tech through its paces.",
+   "description": "",
    "funder": "Department of National Defence – IDEaS",
    "via": null,
    "source_id": "ideas",
@@ -4726,11 +4812,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4755,7 +4841,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4763,7 +4849,7 @@
    "id": "2533b8c28c95dca9",
    "title": "Tariff and Customs Advisory Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/tariff-and-customs-advisory-program",
-   "description": "We are accepting applications for the Tariff and Customs Advisory Program (TCAP). Spaces are limited. The application deadline is December 31, 2026, or until program funds are fully committed.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -4775,11 +4861,11 @@
    ],
    "audience": [],
    "deadline": "2026-12-31",
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4787,7 +4873,7 @@
    "id": "c97b53ebb769528f",
    "title": "Targeted Geoscience Initiative",
    "url": "https://research-tools.mun.ca/funding/opportunities/targeted-geoscience-initiative/",
-   "description": "The Targeted Geoscience Initiative (TGI) is currently accepting proposals for one- or two-year projects to improve the effectiveness of targeting buried mineral deposits by the Canadian mineral industry.",
+   "description": "",
    "funder": "National Research Council of Canada (NRC)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -4795,18 +4881,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership"
+    "Research"
    ],
-   "audience": [
-    "Industry & SMEs"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4833,7 +4916,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4861,7 +4944,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4925,7 +5008,7 @@
    "id": "84d994b47430733c",
    "title": "Supplier Diversity Certification Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/supplier-diversity-certification-program",
-   "description": "",
+   "description": "You can download the Guidelines & FAQ by clicking the link on the sidebar under Related Documents.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -4937,11 +5020,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "unknown",
+   "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4965,7 +5048,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -4992,7 +5075,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5018,7 +5101,7 @@
    "published": null,
    "content_hash": "8464bcccc3f4ebdf84a73457501433266d2fb81d",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5043,7 +5126,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5071,7 +5154,7 @@
    "published": "2022-03-15T08:41:14",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5097,7 +5180,7 @@
    "published": "2022-03-24T11:55:48",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5124,7 +5207,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5200,10 +5283,10 @@
    "deadline": null,
    "status": "open",
    "published": null,
-   "content_hash": "47595a3b531799dcf804679bd28c44f87820eb18",
+   "content_hash": "2510b48a201318a5c4dc7369e1f247c32eefec70",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "last_seen": "2026-12-28",
+   "updated": "2026-12-28",
    "active": true
   },
   {
@@ -5226,7 +5309,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5254,7 +5337,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5279,7 +5362,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5329,7 +5412,7 @@
    "published": "2022-10-27T14:14:13",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5357,7 +5440,7 @@
    "published": "2022-03-15T08:35:26",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5381,7 +5464,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5406,7 +5489,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5414,7 +5497,7 @@
    "id": "13ff7691e7ad42e6",
    "title": "Sandboxes",
    "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/sandboxes.html",
-   "description": "We bring in the experts, you bring the technology. Then, it’s play time.",
+   "description": "",
    "funder": "Department of National Defence – IDEaS",
    "via": null,
    "source_id": "ideas",
@@ -5426,11 +5509,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5508,7 +5591,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5597,7 +5680,7 @@
    "id": "c5449a582fc01f32",
    "title": "RevUp! Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/revup-program",
-   "description": "You can download the Guidelines and Schedule of Eligible Project Costs template by clicking the link on the sidebar under Related Documents.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -5609,11 +5692,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "closed",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5737,7 +5820,7 @@
    "published": "2022-10-27T14:13:28",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5764,7 +5847,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5789,7 +5872,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5815,7 +5898,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5823,7 +5906,7 @@
    "id": "3bff69322ff12df0",
    "title": "Regional Development Fund",
    "url": "https://www.gov.nl.ca/jgrd/funding/regional-development-fund/",
-   "description": "",
+   "description": "The Department of Jobs, Growth and Rural Development provides support to organizations by way of non-repayable contributions for projects aimed...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -5839,7 +5922,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5868,7 +5951,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5895,7 +5978,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5920,7 +6003,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5950,7 +6033,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -5958,7 +6041,7 @@
    "id": "a1cfff8578f156af",
    "title": "REFINE | Buyer Engagement",
    "url": "https://investnovascotia.ca/incentives-programs-services/refine-buyer-engagement",
-   "description": "",
+   "description": "You can download the Guidelines & FAQ by clicking the link on the sidebar under Related Documents.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -5970,11 +6053,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "unknown",
+   "status": "closed",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6026,7 +6109,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6050,7 +6133,7 @@
    "published": "2022-01-27T21:48:26",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6075,7 +6158,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6083,7 +6166,7 @@
    "id": "bf5a4d57f88b8923",
    "title": "Productivity and Innovation Voucher Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/productivity-and-innovation-voucher-program",
-   "description": "",
+   "description": "You can download the Guidelines, FAQ, and the Application Form by clicking the link on the sidebar under Related Documents.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -6095,11 +6178,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "unknown",
+   "status": "closed",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6125,7 +6208,7 @@
    "published": "2026-09-01T13:42:13",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6152,7 +6235,7 @@
    "published": "2024-05-30T11:11:00",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6181,7 +6264,7 @@
    "published": "2022-01-27T21:45:16",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6189,7 +6272,7 @@
    "id": "b32e12419fc3bf1e",
    "title": "Preserving Human Skills and Agency in The Age of Intelligent Technologies",
    "url": "https://research-tools.mun.ca/funding/opportunities/preserving-human-skills-and-agency-in-the-age-of-intelligent-technologies/",
-   "description": "CSA Group is pleased to announce the launch of a new research initiative within the Explore Research Program , a forward-looking research effort designed to support projects that help Canada anticipate and address emerging challenges. The new initiative, Preserving Human Skills and Agency in The Age of Intelligent Technologies , aims to understand how to identify and support the capabilities…",
+   "description": "",
    "funder": "CSA Group",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6205,7 +6288,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6230,7 +6313,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6238,7 +6321,7 @@
    "id": "3e2b08963766c72b",
    "title": "Point",
    "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/point.html",
-   "description": "The POINT pilot is being tested on select IDEaS contract-based challenges to help streamline the acquisition of innovations that have successfully completed IDEaS funding. At Canada’s discretion, promising innovations may be awarded a contract for the acquisition of their solution at scale for operational use by the Department of National Defence and the Canadian Armed Forces (DND/CAF).",
+   "description": "",
    "funder": "Department of National Defence – IDEaS",
    "via": null,
    "source_id": "ideas",
@@ -6254,7 +6337,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6262,7 +6345,7 @@
    "id": "a93528a6c41c467f",
    "title": "Pfizer RFP: Clinical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer",
    "url": "https://research-tools.mun.ca/funding/opportunities/pfizer-rfp-clinical-research-studies-of-atirmociclib-in-hr-her2-and-or-her2-breast-cancer/",
-   "description": "Pfizer supports the global healthcare community’s independent initiatives (e.g., research, quality improvement or education) to improve patient outcomes in areas of unmet medical need that are aligned with Pfizer’s medical and/or scientific strategies.",
+   "description": "",
    "funder": "Pfizer Inc",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6271,7 +6354,6 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "International",
     "Health & life sciences"
    ],
    "audience": [],
@@ -6280,7 +6362,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6332,7 +6414,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "1154c4788a2940a1",
@@ -6359,7 +6441,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6419,7 +6501,7 @@
    "id": "d02ffbf477c2751b",
    "title": "POPCORN One-Year Pilot Randomized Trial Funding Opportunity",
    "url": "https://research-tools.mun.ca/funding/opportunities/popcorn-one-year-pilot-randomized-trial-funding-opportunity/",
-   "description": "to announce a Call for Applications for a one-year funding opportunity for pilot Randomized Trials (RTs), supporting the launch of new Canadian trials and the expansion of existing international trials into Canada.",
+   "description": "",
    "funder": "POPCORN (Pediatric Outcome imProvement through COordination of Research Networks)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6427,19 +6509,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Talent & internships",
-    "International"
+    "Research"
    ],
-   "audience": [
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6466,7 +6544,7 @@
    "published": "2022-10-27T14:12:45",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6490,7 +6568,7 @@
    "published": "2026-03-26T15:57:52",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6514,7 +6592,7 @@
    "published": "2026-03-26T15:56:14",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6549,7 +6627,7 @@
    "id": "1920e280527a03bd",
    "title": "OFI Community-Led Research Program – Tier 2",
    "url": "https://research-tools.mun.ca/funding/opportunities/ofi-community-led-research-program-tier-2/",
-   "description": "The Community-Led Research Program is designed to support community‑led initiatives that build respectful, reciprocal relationships between Indigenous and Indigenous‑linked communities and the four Transforming Climate Action (TCA) partner institutions: Dalhousie University, Université du Québec à Rimouski, Université Laval, and Memorial University.",
+   "description": "",
    "funder": "Ocean Frontier Institute",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6557,19 +6635,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership",
-    "Clean tech & climate"
+    "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6577,7 +6651,7 @@
    "id": "005d71160323a297",
    "title": "Nutrition Research Funding Program – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/nutrition-research-funding-program-loi/",
-   "description": "DFC’s Nutrition Research Funding Program offers financial support for research projects in the area of human nutrition and health, food science and sustainable diets, in relation to dairy products. Projects are peer-reviewed and evaluated by an expert scientific advisory committee comprised of renowned Canadian researchers with expertise in various areas of food science, nutrition, health and…",
+   "description": "",
    "funder": "Dairy Farmers of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6585,19 +6659,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Clean tech & climate",
-    "Health & life sciences"
+    "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6605,7 +6675,7 @@
    "id": "526e3c3ecfed3e00",
    "title": "Nutrition Research Funding Program – Full Application",
    "url": "https://research-tools.mun.ca/funding/opportunities/nutrition-research-funding-program-full-application/",
-   "description": "DFC’s Nutrition Research Funding Program offers financial support for research projects in the area of human nutrition and health, food science and sustainable diets, in relation to dairy products. Projects are peer-reviewed and evaluated by an expert scientific advisory committee comprised of renowned Canadian researchers with expertise in various areas of food science, nutrition, health and…",
+   "description": "",
    "funder": "Dairy Farmers of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -6613,19 +6683,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Clean tech & climate",
-    "Health & life sciences"
+    "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": "2027-04-16",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6652,13 +6718,13 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "fe40f59232acc4fd",
    "title": "Nova Scotia Loyal Producer Labelling Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/nova-scotia-loyal-producer-labelling-program",
-   "description": "Increase your company’s brand awareness and make it easier for consumers to choose locally made products.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -6668,15 +6734,13 @@
    "categories": [
     "SME & business"
    ],
-   "audience": [
-    "Industry & SMEs"
-   ],
+   "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6702,7 +6766,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "a12c0c33cc39a302",
@@ -6748,7 +6812,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6776,33 +6840,6 @@
    "last_seen": "2026-11-19",
    "updated": null,
    "active": true
-  },
-  {
-   "id": "029e0ccf62a94bcf",
-   "title": "Nominate a Student – Paul and Gerri Charette Bursary",
-   "url": "https://www.collegesinstitutes.ca/opportunity/nominate-a-student/",
-   "description": "Deadline: November 9, 2026 The Paul and Gerri Charette Bursary provides financial support to learners who demonstrate financial need and face barriers to participating in and completing post-secondary education. Through the generosity of Paul and Gerri Charette, the program helps colleges, institutes, CEGEPs, polytechnics, and Indigenous Institutes recognize and support learners whose…",
-   "funder": "Colleges and Institutes Canada (CICan)",
-   "via": null,
-   "source_id": "cican",
-   "source_name": "Colleges and Institutes Canada",
-   "region": "National",
-   "kind": "Call",
-   "categories": [
-    "Talent & internships"
-   ],
-   "audience": [
-    "Colleges & polytechnics",
-    "Students & trainees"
-   ],
-   "deadline": "2026-11-09",
-   "status": "unknown",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-11-09",
-   "updated": null,
-   "active": false
   },
   {
    "id": "268e4ee9ec52e215",
@@ -6851,7 +6888,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6903,7 +6940,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -6928,7 +6965,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7005,7 +7042,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7068,7 +7105,7 @@
    "id": "3c62ee99aba41fbc",
    "title": "NL Support Health Professional-led Research/Evaluation Funding",
    "url": "https://research-tools.mun.ca/funding/opportunities/nl-support-health-professional-led-research-evaluation-funding/",
-   "description": "Applications from Units at Memorial University will follow a Unit Submitted Process within the Researcher Portal",
+   "description": "",
    "funder": "NL SUPPORT",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7079,15 +7116,13 @@
     "Research",
     "Health & life sciences"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7117,7 +7152,7 @@
    "published": null,
    "content_hash": "20661e2c35dfaf952b018fffbfa299f1eb4abe43",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": "2026-11-19",
    "active": true
   },
@@ -7125,7 +7160,7 @@
    "id": "690c98754c3a9506",
    "title": "Multiculturalism and Anti-Racism Program (MARP) the Projects Component, Anti-Racism Call",
    "url": "https://research-tools.mun.ca/funding/opportunities/multiculturalism-and-anti-racism-program-marp-the-projects-component-anti-racism-call/",
-   "description": "The Multiculturalism and Anti-Racism Program (MARP) is launching a new call for proposals under the Projects Component, Anti-Racism Call . Eligible organizations are invited to submit a funding application by November 12 at 4:00 p.m. (ET) . * Applications received after November 12, 2026, at 4:00 p.m. (ET) will not be considered .",
+   "description": "",
    "funder": "Government of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7141,7 +7176,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7167,7 +7202,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "f477084ff1f4d5c1",
@@ -7191,7 +7226,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "211481cda3020b4c",
@@ -7215,7 +7250,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "dc8196cdd0cd4b6e",
@@ -7242,7 +7277,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7270,7 +7305,7 @@
    "published": "2026-05-21T15:40:02",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7299,13 +7334,13 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "64fdcd69c2babfd7",
    "title": "Market Entry Development Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/market-entry-development-program",
-   "description": "We are currently accepting applications for the Market Entry Development Program.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -7317,11 +7352,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7380,7 +7415,7 @@
    "id": "8e447fede912ae08",
    "title": "MINDS Targeted Engagement Grants (TEGs) and Young MINDS Initiative",
    "url": "https://research-tools.mun.ca/funding/opportunities/minds-targeted-engagement-grants-tegs-and-young-minds-initiative/",
-   "description": "MINDS Targeted Engagement Grants provide funding for projects related to defence and security policy.",
+   "description": "",
    "funder": "National Defence and the Canadian Armed Forces",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7388,8 +7423,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Defence & dual-use"
+    "Research"
    ],
    "audience": [],
    "deadline": null,
@@ -7397,7 +7431,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7405,7 +7439,7 @@
    "id": "6d49efa8b24d3345",
    "title": "MINDS Collaborative Networks Program",
    "url": "https://research-tools.mun.ca/funding/opportunities/minds-collaborative-networks-program/",
-   "description": "Collaborative Networks involve multi-disciplinary teams of experts from across Canada and abroad. Networks increase and diversify research on defence and security issues in Canada, with the aim to meet the Defence Team’s need for relevant and timely policy advice.",
+   "description": "",
    "funder": "National Defence and the Canadian Armed Forces",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7414,8 +7448,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
-    "Defence & dual-use"
+    "Industry partnership"
    ],
    "audience": [],
    "deadline": null,
@@ -7423,7 +7456,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7431,7 +7464,7 @@
    "id": "92ac7d48f7a3c31d",
    "title": "MEOPAR Living Lab Fund",
    "url": "https://research-tools.mun.ca/funding/opportunities/meopar-living-lab-fund/",
-   "description": "MEOPAR has opened a new Call for Proposals for the Living Lab Fund, supporting existing, place-based partnerships working to address coastal and marine challenges across Canada.",
+   "description": "",
    "funder": "MEOPAR (Marine Environmental Observation Prediction & Response network)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7439,17 +7472,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership",
-    "Ocean"
+    "Research"
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7505,7 +7536,7 @@
    "id": "04db6896ea929107",
    "title": "Local Supplier Food Safety Support Pilot Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/local-supplier-food-safety-support-pilot-program",
-   "description": "",
+   "description": "The Local Supplier Food Safety Support Pilot Program will help Nova Scotia food and beverage producers successfully achieve and maintain food safety requirements for retailers, food service companies and institutions, or to adjust their food safety program to meet emerging food safety requirements or new markets.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -7515,13 +7546,15 @@
    "categories": [
     "SME & business"
    ],
-   "audience": [],
+   "audience": [
+    "Industry & SMEs"
+   ],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7551,7 +7584,7 @@
    "published": "2022-10-27T14:12:13",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7559,7 +7592,7 @@
    "id": "fda39c0cd57fa290",
    "title": "Launch Export Atlantic Incubator",
    "url": "https://investnovascotia.ca/incentives-programs-services/launch-export-atlantic-incubator",
-   "description": "",
+   "description": "Download the Guidelines by clicking the link on the sidebar under Related Documents.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -7573,11 +7606,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "unknown",
+   "status": "closed",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7629,7 +7662,7 @@
    "published": null,
    "content_hash": "363fe9e69a200b6998bbdf37559eae480062627d",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": "2026-11-16",
    "active": true
   },
@@ -7689,7 +7722,7 @@
    "id": "c461d0e056bd8a46",
    "title": "Job Accelerator and Growth Program",
    "url": "https://www.gov.nl.ca/jgrd/funding/job-accelerator-and-growth-program/",
-   "description": "",
+   "description": "The Job Accelerator and Growth Program (JAG Program) is a new program created to support job creation and investment in...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -7706,7 +7739,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7714,7 +7747,7 @@
    "id": "521c25f1b23967c4",
    "title": "J.R. Smallwood Foundation for Newfoundland & Labrador Studies",
    "url": "https://research-tools.mun.ca/funding/opportunities/j-r-smallwood-foundation-for-newfoundland-labrador-studies/",
-   "description": "Currently the Foundation offers funding under three grant categories: the Research Grant , the Conference Grant and the Publication Subvention Grant . The application deadline for all types of funding is N ovember 25, 2026. There are three separate sets of instructions for Research Grants. Applicants should follow the instructions that fit their circumstances.",
+   "description": "",
    "funder": "Memorial University of Newfoundland",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7730,7 +7763,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7738,7 +7771,7 @@
    "id": "434e53172be6cb66",
    "title": "Investment Attraction Fund",
    "url": "https://www.gov.nl.ca/jgrd/funding/investment-attraction-fund/",
-   "description": "",
+   "description": "PURPOSE The Investment Attraction Fund (“Fund”) is designed to attract large-scale businesses and foreign direct investment (“FDI”) to the Province...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -7748,13 +7781,15 @@
    "categories": [
     "SME & business"
    ],
-   "audience": [],
+   "audience": [
+    "Industry & SMEs"
+   ],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7762,7 +7797,7 @@
    "id": "01b88865e5877487",
    "title": "Invest Nova Scotia Accelerate",
    "url": "https://investnovascotia.ca/incentives-programs-services/invest-nova-scotia-accelerate",
-   "description": "You can download the Guidelines, Application Form, Eligible Expenses & Claims FAQ documents by clicking the link on the sidebar under Related Documents.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -7775,11 +7810,11 @@
    ],
    "audience": [],
    "deadline": "2027-01-12",
-   "status": "closed",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7818,7 +7853,7 @@
    "id": "38099bb1e0362076",
    "title": "International Grenfell Association Grant",
    "url": "https://research-tools.mun.ca/funding/opportunities/international-grenfell-association-grant/",
-   "description": "International Grenfell Association (IGA) grants are funded through monies raised since the early 1900’s by supporters in Canada, the USA, Great Britain, and Ireland. Used initially to pay for programs now provided by government, these funds create a grant program that responds to the needs of coastal communities in Northern Newfoundland and Labrador.",
+   "description": "",
    "funder": "International Grenfell Association",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -7838,7 +7873,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7868,7 +7903,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7922,7 +7957,7 @@
    "published": null,
    "content_hash": "f2b2f5d2244a0a7537be4ae122cf97a9908b6450",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7953,7 +7988,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -7977,7 +8012,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8002,7 +8037,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8010,7 +8045,7 @@
    "id": "8d90db0605ef098d",
    "title": "Innovation and Business Development Fund",
    "url": "https://www.gov.nl.ca/jgrd/funding/innovation-and-business-development-fund/",
-   "description": "",
+   "description": "The Innovation and Business Development Fund is focused on investments to grow Newfoundland and Labrador’s oil and gas supply and...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -8028,7 +8063,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8058,7 +8093,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8066,7 +8101,7 @@
    "id": "d67660b4c3f7e0e2",
    "title": "Innovation Rebate Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/innovation-rebate-program",
-   "description": "",
+   "description": "You can download the Guidelines and FAQ by clicking the link on the sidebar under Related Documents.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -8082,7 +8117,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8106,20 +8141,20 @@
    "audience": [
     "Students & trainees"
    ],
-   "deadline": null,
+   "deadline": "2027-01-10",
    "status": "upcoming",
    "published": null,
-   "content_hash": "6bfde72ea0e077a37575db420962e22ce8923a17",
+   "content_hash": "8ec02ee4f6ab37bb25675cc184ed90b67ebe5893",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "last_seen": "2026-12-28",
+   "updated": "2026-12-28",
    "active": true
   },
   {
    "id": "e33d3fc0b62105d8",
    "title": "Innovation Networks",
    "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/innovation-networks.html",
-   "description": "Up to $3M to stimulate the free flow of ideas critical for innovation.",
+   "description": "",
    "funder": "Department of National Defence – IDEaS",
    "via": null,
    "source_id": "ideas",
@@ -8131,11 +8166,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8163,7 +8198,7 @@
    "published": "2022-09-20T12:02:23",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8213,7 +8248,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8239,7 +8274,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8265,7 +8300,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8294,7 +8329,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8347,7 +8382,7 @@
    "published": "2026-03-26T16:07:50",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8371,7 +8406,7 @@
    "published": "2026-03-26T16:07:09",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8396,7 +8431,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8423,7 +8458,7 @@
    "published": "2026-03-26T16:11:05",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8478,7 +8513,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8507,7 +8542,7 @@
    "published": null,
    "content_hash": "0f44f730fe1d4ac6b4c09f20964233557a7d12fc",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8613,34 +8648,10 @@
    "active": false
   },
   {
-   "id": "452666e5e7d01957",
-   "title": "Heart and Stroke Foundation – Grants-In-Aid",
-   "url": "https://research-tools.mun.ca/funding/opportunities/heart-and-stroke-foundation-grants-in-aid/",
-   "description": "",
-   "funder": "Heart and Stroke Foundation of Canada",
-   "via": "Memorial University",
-   "source_id": "mun-rfd",
-   "source_name": "Memorial University – Research Funding Database",
-   "region": "Atlantic",
-   "kind": "Call",
-   "categories": [
-    "Research"
-   ],
-   "audience": [],
-   "deadline": null,
-   "status": "open",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-11-09",
-   "updated": null,
-   "active": false
-  },
-  {
    "id": "1002d180bef88820",
    "title": "Harvester Enterprise Loan Program",
    "url": "https://www.gov.nl.ca/jgrd/funding/harvester-enterprise-loan-program/",
-   "description": "",
+   "description": "The Harvester Enterprise Loan Program (the “Program”) is an enhancement of the former Fisheries Loan Guarantee Program and will expand...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -8648,7 +8659,8 @@
    "region": "Newfoundland and Labrador",
    "kind": "Program",
    "categories": [
-    "SME & business"
+    "SME & business",
+    "Ocean"
    ],
    "audience": [
     "Industry & SMEs"
@@ -8658,7 +8670,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8666,7 +8678,7 @@
    "id": "2b1c3e357401109d",
    "title": "GreenShoots",
    "url": "https://investnovascotia.ca/incentives-programs-services/greenshoots",
-   "description": "You can download the Info Kit and Application Form by clicking the link on the sidebar under Related Documents.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -8679,11 +8691,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "closed",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8691,7 +8703,7 @@
    "id": "6af09785c084546d",
    "title": "Green Transition Fund Program",
    "url": "https://www.gov.nl.ca/jgrd/funding/green-transition-fund-program/",
-   "description": "",
+   "description": "As of March 1st, 2025, the Green Transition Fund will be accepting applications through a continual intake process. Applicants are...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -8704,11 +8716,11 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "unknown",
+   "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8738,7 +8750,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8768,7 +8780,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8797,7 +8809,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8826,7 +8838,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8856,7 +8868,7 @@
    "published": null,
    "content_hash": "c485c64f7f95a3c0577bf0024893bfd043481a0e",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": "2026-11-19",
    "active": true
   },
@@ -8886,7 +8898,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8935,7 +8947,7 @@
    "published": null,
    "content_hash": "e95991e62422ace08ab62050e81cbb9e65bad844",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8943,7 +8955,7 @@
    "id": "41b2a75f286af432",
    "title": "France Canada Research Fund (FCRF)",
    "url": "https://research-tools.mun.ca/funding/opportunities/france-canada-research-fund-fcrf/",
-   "description": "The France Canada Research Fund is a major instrument of Franco-Canadian scientific cooperation, created in 2000 through an agreement between the French Embassy in Canada and a consortium of 23 Canadian universities.",
+   "description": "",
    "funder": "France Canada Research Fund (FCRF)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -8951,19 +8963,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership",
-    "Infrastructure & equipment"
+    "Research"
    ],
-   "audience": [
-    "Universities"
-   ],
+   "audience": [],
    "deadline": "2027-01-08",
    "status": "open",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -8989,7 +8997,7 @@
    "published": "2022-03-15T08:34:00",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9014,7 +9022,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9091,7 +9099,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9147,7 +9155,7 @@
    "published": "2026-05-21T15:40:53",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9175,7 +9183,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "1848156b36c82b62",
@@ -9208,7 +9216,7 @@
    "id": "c6c520abcc3067e4",
    "title": "Export Development Program",
    "url": "https://investnovascotia.ca/incentives-programs-services/export-development-program",
-   "description": "The Export Development Program supports businesses to increase sales outside of Nova Scotia and improve competitiveness.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -9219,15 +9227,13 @@
     "SME & business",
     "International"
    ],
-   "audience": [
-    "Industry & SMEs"
-   ],
+   "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9257,7 +9263,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "f5a81d5fa5beab69",
@@ -9279,7 +9285,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9305,7 +9311,7 @@
    "published": "2022-01-27T21:09:29",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9333,7 +9339,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9361,7 +9367,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9391,7 +9397,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9417,7 +9423,7 @@
    "published": "2022-10-27T14:10:50",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9446,7 +9452,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9501,7 +9507,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9525,7 +9531,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9558,7 +9564,7 @@
    "id": "d497160adc1c531d",
    "title": "Early Stage Commercialization Fund",
    "url": "https://investnovascotia.ca/incentives-programs-services/early-stage-commercialization-fund",
-   "description": "You can download the Guidelines and Proposal Form by clicking the link on the sidebar under Related Documents.",
+   "description": "",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -9571,11 +9577,11 @@
    ],
    "audience": [],
    "deadline": "2027-01-11",
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9599,7 +9605,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9625,7 +9631,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9633,7 +9639,7 @@
    "id": "1ddc8a0a4c8df730",
    "title": "Digital Media Tax Credit",
    "url": "https://investnovascotia.ca/incentives-programs-services/digital-media-tax-credit",
-   "description": "",
+   "description": "The Digital Media Tax Credit (DMTC) is a refundable tax credit for costs directly related to the development of interactive digital media products in Nova Scotia.",
    "funder": "Invest Nova Scotia",
    "via": null,
    "source_id": "invest-ns",
@@ -9650,7 +9656,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9723,7 +9729,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9731,7 +9737,7 @@
    "id": "65474d46a7c316e6",
    "title": "CubeSat Initiative in Canada for STEM (CUBICS) 2026",
    "url": "https://research-tools.mun.ca/funding/opportunities/cubesat-initiative-in-canada-for-stem-cubics-2026/",
-   "description": "Following the successful Canadian CubeSat Project ( CCP ) in 2017 and the CubeSats Initiative in Canada for STEM (CUBICS) in 2022 , the Canadian Space Agency is launching a new Canada-wide initiative. CUBICS 2026 will provide postsecondary institutions across Canada with an opportunity to engage their students in a real space science mission by designing, building, testing, and eventually…",
+   "description": "",
    "funder": "Canadian Space Agency",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -9739,19 +9745,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Talent & internships",
-    "Quantum & emerging tech"
+    "Research"
    ],
-   "audience": [
-    "Students & trainees"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9776,7 +9778,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9801,7 +9803,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9809,34 +9811,7 @@
    "id": "6d9087f2babe6959",
    "title": "Contests",
    "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/contests.html",
-   "description": "Competition between innovators is the fuel we use to foster the best innovative solutions.",
-   "funder": "Department of National Defence – IDEaS",
-   "via": null,
-   "source_id": "ideas",
-   "source_name": "IDEaS (National Defence)",
-   "region": "National",
-   "kind": "Call",
-   "categories": [
-    "Defence & dual-use",
-    "SME & business"
-   ],
-   "audience": [
-    "Industry & SMEs"
-   ],
-   "deadline": null,
-   "status": "open",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
-   "updated": null,
-   "active": true
-  },
-  {
-   "id": "77ea24c039f3a87e",
-   "title": "Competitive Projects",
-   "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/competitive-projects.html",
-   "description": "Up to $6.75M in phased development funding to propel technology forward.",
+   "description": "",
    "funder": "Department of National Defence – IDEaS",
    "via": null,
    "source_id": "ideas",
@@ -9848,11 +9823,35 @@
    ],
    "audience": [],
    "deadline": null,
-   "status": "open",
+   "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
+   "updated": null,
+   "active": true
+  },
+  {
+   "id": "77ea24c039f3a87e",
+   "title": "Competitive Projects",
+   "url": "https://www.canada.ca/en/department-national-defence/programs/defence-ideas/element/competitive-projects.html",
+   "description": "",
+   "funder": "Department of National Defence – IDEaS",
+   "via": null,
+   "source_id": "ideas",
+   "source_name": "IDEaS (National Defence)",
+   "region": "National",
+   "kind": "Call",
+   "categories": [
+    "Defence & dual-use"
+   ],
+   "audience": [],
+   "deadline": null,
+   "status": "unknown",
+   "published": null,
+   "content_hash": null,
+   "first_seen": "2026-10-26",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9878,7 +9877,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9939,7 +9938,7 @@
    "id": "dca18478fe93b2ce",
    "title": "Community Capacity Building",
    "url": "https://www.gov.nl.ca/jgrd/funding/community-capacity-building-program/",
-   "description": "",
+   "description": "The Community Capacity Building component assists groups by enhancing skills essential to regional economic planning, development and implementation. The component...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -9955,7 +9954,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -9980,7 +9979,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10034,7 +10033,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "aa2cf42124e70db6",
@@ -10088,7 +10087,7 @@
    "published": "2022-03-15T08:32:27",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10115,7 +10114,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10139,35 +10138,9 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
-  },
-  {
-   "id": "2eb71fb250ebc7e0",
-   "title": "Canada–G7–Nordic call for proposals on quantum technologies",
-   "url": "https://research-tools.mun.ca/funding/opportunities/canada-g7-nordic-call-for-proposals-on-quantum-technologies/",
-   "description": "",
-   "funder": "Natural Sciences and Engineering Research Council (NSERC)",
-   "via": "Memorial University",
-   "source_id": "mun-rfd",
-   "source_name": "Memorial University – Research Funding Database",
-   "region": "Atlantic",
-   "kind": "Call",
-   "categories": [
-    "Research",
-    "AI & digital",
-    "Quantum & emerging tech"
-   ],
-   "audience": [],
-   "deadline": null,
-   "status": "open",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-11-09",
-   "updated": null,
-   "active": false
   },
   {
    "id": "0e711d40886ccfbc",
@@ -10189,7 +10162,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10219,7 +10192,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10227,7 +10200,7 @@
    "id": "9680825d2ed05c36",
    "title": "Canada Nature Fund for Aquatic Species at Risk (CNFASAR)",
    "url": "https://research-tools.mun.ca/funding/opportunities/canada-nature-fund-for-aquatic-species-at-risk-cnfasar/",
-   "description": "The objective of CNFASAR is to advance recovery outcomes for aquatic species at risk by supporting multi-year, multi-partner, and multi-species stewardship projects that use place- or threat-based approaches to deliver recovery measures for aquatic species at risk.",
+   "description": "",
    "funder": "Fisheries and Oceans Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -10235,8 +10208,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Industry partnership"
+    "Research"
    ],
    "audience": [],
    "deadline": null,
@@ -10244,7 +10216,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10273,7 +10245,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10358,7 +10330,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10413,7 +10385,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10573,7 +10545,7 @@
    "id": "0c542ffdcd9c4eab",
    "title": "CIHR Health System Impact Fellowship",
    "url": "https://research-tools.mun.ca/funding/opportunities/cihr-health-system-impact-fellowship/",
-   "description": "An information webinar for prospective applicants and health system organizations will take place on November 4, 2026 , from 12:00–1:00 p.m. ET. Register here .",
+   "description": "",
    "funder": "Canadian Institute of Health Research (CIHR)",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -10593,7 +10565,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10645,7 +10617,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10653,7 +10625,7 @@
    "id": "be761e3da1b2c0c4",
    "title": "Business Investment Program",
    "url": "https://www.gov.nl.ca/jgrd/funding/business-investment-program/",
-   "description": "",
+   "description": "The Business Investment Program provides term loans to small and medium-sized enterprises (SMEs) in strategic growth sectors as identified by...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -10671,7 +10643,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10679,7 +10651,7 @@
    "id": "49acc74cbe5d55bd",
    "title": "Business Growth Program",
    "url": "https://www.gov.nl.ca/jgrd/funding/business-growth-program/",
-   "description": "",
+   "description": "The Business Growth Program provides non-repayable contributions for projects or initiatives to assist businesses start, innovate, scale and improve sales...",
    "funder": "Government of NL – Jobs, Growth and Rural Development",
    "via": null,
    "source_id": "nl-jgrd",
@@ -10697,7 +10669,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10723,7 +10695,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10747,7 +10719,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10802,7 +10774,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10950,7 +10922,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10980,7 +10952,7 @@
    "published": null,
    "content_hash": "17223dca9153548946acf1ae775e141d15564e7b",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -10988,7 +10960,7 @@
    "id": "8bae18ab5437a77e",
    "title": "Atlantic Fisheries Fund",
    "url": "https://research-tools.mun.ca/funding/opportunities/atlantic-fisheries-fund/",
-   "description": "The renewed Atlantic Fisheries Fund (AFF) is a contribution program funded jointly by the federal and provincial governments. It will invest over $300 million over 5 years to support Canada’s fish and seafood sector.",
+   "description": "",
    "funder": "Fisheries and Oceans Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -11005,7 +10977,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11033,7 +11005,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11069,7 +11041,7 @@
    "id": "a6dd14a43a15a89f",
    "title": "ArcticNet Call for Proposals: Partnered Research Program",
    "url": "https://research-tools.mun.ca/funding/opportunities/arcticnet-call-for-proposals-partnered-research-program/",
-   "description": "This new Call for Proposals brings together ArcticNet and competition partners, Genome Canada and the Ocean Tracking Network (OTN) , to support interdisciplinary research addressing key priorities across the Canadian North.",
+   "description": "",
    "funder": "ArcticNet",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -11078,8 +11050,7 @@
    "kind": "Call",
    "categories": [
     "Research",
-    "Industry partnership",
-    "Ocean"
+    "Industry partnership"
    ],
    "audience": [],
    "deadline": null,
@@ -11087,7 +11058,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11116,7 +11087,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11174,7 +11145,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11234,7 +11205,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11260,7 +11231,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11284,7 +11255,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11312,7 +11283,7 @@
    "published": "2022-10-27T13:42:43",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11340,7 +11311,7 @@
    "published": "2025-01-21T15:13:50",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11371,7 +11342,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11401,7 +11372,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11432,7 +11403,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11464,7 +11435,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11490,7 +11461,7 @@
    "published": "2026-03-26T15:59:36",
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11516,31 +11487,6 @@
    "content_hash": null,
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-19",
-   "updated": null,
-   "active": false
-  },
-  {
-   "id": "fc1bfe59dab5d564",
-   "title": "AI-Assisted Seabed Habitat Assessment in the Flemish Pass- EOI",
-   "url": "https://research-tools.mun.ca/funding/opportunities/ai-assisted-seabed-habitat-assessment-in-the-flemish-pass-eoi/",
-   "description": "",
-   "funder": "Equinor",
-   "via": "Memorial University",
-   "source_id": "mun-rfd",
-   "source_name": "Memorial University – Research Funding Database",
-   "region": "Atlantic",
-   "kind": "Call",
-   "categories": [
-    "Research",
-    "AI & digital"
-   ],
-   "audience": [],
-   "deadline": null,
-   "status": "unknown",
-   "published": null,
-   "content_hash": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-11-09",
    "updated": null,
    "active": false
   },
@@ -11572,7 +11518,7 @@
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-21",
    "updated": null,
-   "active": true
+   "active": false
   },
   {
    "id": "e3d3aca8b28093cf",
@@ -11595,7 +11541,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11603,7 +11549,7 @@
    "id": "2ebd1dee5e4bc54e",
    "title": "2027 WES Ecosystem Fund",
    "url": "https://research-tools.mun.ca/funding/opportunities/2027-wes-ecosystem-fund/",
-   "description": "The Government of Canada is advancing gender equality and women’s economic empowerment through the Women Entrepreneurship Strategy (WES, or the Strategy). As part of the Strategy, the Government is ensuring women across Canada have access to the business supports they need to start or grow a business. The 2027 WES Ecosystem Fund call for proposals is now open. This call will identify and select…",
+   "description": "",
    "funder": "Government of Canada",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -11611,19 +11557,15 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Intellectual property",
-    "Startups & spin-offs"
+    "Research"
    ],
-   "audience": [
-    "Industry & SMEs"
-   ],
+   "audience": [],
    "deadline": null,
    "status": "unknown",
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11655,7 +11597,7 @@
    "id": "29241ec616019f9d",
    "title": "2026 International Joint Initiative for Research Harnessing Disruptive Technologies to Address Global Challenges",
    "url": "https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/international/2026/competition-concours-eng.aspx",
-   "description": "",
+   "description": "2026 International Joint Initiative for Research Harnessing Disruptive Technologies to Address Global Challenges",
    "funder": "Tri-agency (NFRF)",
    "via": null,
    "source_id": "nfrf",
@@ -11675,7 +11617,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11683,7 +11625,7 @@
    "id": "5b03189fa9622f01",
    "title": "2026 Future Leaders in Canadian Brain Research – application",
    "url": "https://research-tools.mun.ca/funding/opportunities/2026-future-leaders-in-canadian-brain-research-application/",
-   "description": "Supported by the Canada Brain Research Fund, the purpose of the Future Leaders in Canadian Brain Research program is to accelerate novel and transformative research that will fundamentally change our understanding of nervous system function and dysfunction and their impact on health. The ultimate goal is to reduce the social and economic burden of neurological and mental health illnesses through…",
+   "description": "",
    "funder": "Brain Canada Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -11691,9 +11633,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Startups & spin-offs",
-    "Health & life sciences"
+    "Research"
    ],
    "audience": [],
    "deadline": "2027-02-17",
@@ -11701,7 +11641,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11709,7 +11649,7 @@
    "id": "55738adec11d216a",
    "title": "2026 Future Leaders in Canadian Brain Research – LOI",
    "url": "https://research-tools.mun.ca/funding/opportunities/2026-future-leaders-in-canadian-brain-research-loi/",
-   "description": "Supported by the Canada Brain Research Fund, the purpose of the Future Leaders in Canadian Brain Research program is to accelerate novel and transformative research that will fundamentally change our understanding of nervous system function and dysfunction and their impact on health. The ultimate goal is to reduce the social and economic burden of neurological and mental health illnesses through…",
+   "description": "",
    "funder": "Brain Canada Foundation",
    "via": "Memorial University",
    "source_id": "mun-rfd",
@@ -11717,9 +11657,7 @@
    "region": "Atlantic",
    "kind": "Call",
    "categories": [
-    "Research",
-    "Startups & spin-offs",
-    "Health & life sciences"
+    "Research"
    ],
    "audience": [],
    "deadline": null,
@@ -11727,7 +11665,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
@@ -11735,7 +11673,7 @@
    "id": "38f35309934181a3",
    "title": "2026 Exploration Competition",
    "url": "https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/exploration/2026/competition-concours-eng.aspx",
-   "description": "",
+   "description": "Funding opportunity description for the New Frontiers in Research Fund: 2026 Exploration Competition",
    "funder": "Tri-agency (NFRF)",
    "via": null,
    "source_id": "nfrf",
@@ -11751,7 +11689,7 @@
    "published": null,
    "content_hash": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "updated": null,
    "active": true
   },
